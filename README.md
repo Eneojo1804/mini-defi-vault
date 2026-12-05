@@ -25,12 +25,12 @@ A decentralized finance (DeFi) vault application that allows users to connect th
 
 ## Smart Contract Details
 - **Network:** [Ethereum Sepolia Testnet]
-- **Contract Address:** `[Insert your 0x... contract address here]`
+- **Contract Address:** "0x11873b115e4c1260b962d53497baf1b54e994c42",]`
 
 ---
 
 ## How to Use (For Reviewers & Users)
-1. **Desktop:** Open the [Live Demo](https://vercel.app) in a browser with a Web3 wallet extension installed (such as MetaMask).
+1. **Desktop:** Open the [Live Demo](https://mini-defi-vaul.vercel.app) in a browser with a Web3 wallet extension installed (such as MetaMask).
 2. **Mobile:** Open your wallet app's built-in **Browser / Explore** tab and navigate to `https://vercel.app`.
 3. Switch your wallet network to **[Sepolia ethereum]**.
 4. Click **Connect Wallet** and approve the connection prompt.
