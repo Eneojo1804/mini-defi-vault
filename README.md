@@ -2,7 +2,7 @@
 
 A decentralized finance (DeFi) vault application that allows users to connect their Web3 wallet, deposit funds, check their vault balance, and withdraw assets on-chain.
 
-**Live Demo:** [https://vercel.app](https://vercel.app)
+**Live Demo:** [https://mini-defi-vault.vercel.app]
 
 ---
 
