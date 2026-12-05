@@ -1,37 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mini DeFi Vault
 
-## Getting Started
+A decentralized finance (DeFi) vault application that allows users to connect their Web3 wallet, deposit funds, check their vault balance, and withdraw assets on-chain.
 
-First, run the development server:
+**Live Demo:** [https://vercel.app](https://vercel.app)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
+- **Wallet Connection:** Connect and disconnect Web3 wallets (e.g., MetaMask, HashPack, or browser-injected wallets).
+- **Deposit Funds:** Deposit tokens/native currency securely into the smart contract vault.
+- **Withdraw Funds:** Withdraw deposited balances back to the connected wallet.
+- **Real-Time Balance Tracking:** View current wallet and vault balances directly from the blockchain.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
+- **Frontend:** [Next.js / React / HTML, CSS, JavaScript]
+- **Web3 Integration:** Ethers.js
+- **Smart Contract:** Solidity
+- **Network:** [ Sepolia Testnet ]
+- **Deployment:** Vercel
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Smart Contract Details
+- **Network:** [Ethereum Sepolia Testnet]
+- **Contract Address:** `[Insert your 0x... contract address here]`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## How to Use (For Reviewers & Users)
+1. **Desktop:** Open the [Live Demo](https://vercel.app) in a browser with a Web3 wallet extension installed (such as MetaMask).
+2. **Mobile:** Open your wallet app's built-in **Browser / Explore** tab and navigate to `https://vercel.app`.
+3. Switch your wallet network to **[Sepolia ethereum]**.
+4. Click **Connect Wallet** and approve the connection prompt.
+5. Enter an amount and click **Deposit** or **Withdraw** to interact with the vault.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Local Setup & Installation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-git
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Eneojo1804/mini-defi-vault.git
+   cd mini-defi-vault 
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   npm run dev
+   ```
+
+3. **Configure environment variables:**
+   Create a `.env.local` file in the root directory and add your contract address:
+   ```env
+   NEXT_PUBLIC_CONTRACT_ADDRESS=[your_contract_address]
+   ```
+
+4. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
