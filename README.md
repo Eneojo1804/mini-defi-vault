@@ -20,14 +20,14 @@ Thank you for contributing to our mini defi vault! This guide helps ensure smoot
 ## Getting Started
 
 ### Prerequisites
-- Node.js v18+
+- Node.js v22+
 - npm or yarn
 - Git
 - Metamask Wallet (for testing)
 
 ### Setup
 ```bash
-git clone https://github.com/Bravolakmedia/mini-defi-vault.git
+git clone https://github.com/Eneojo1804/mini-defi-vault.git
 cd mini-defi-vault
 npm install
 npm run dev
@@ -190,13 +190,6 @@ Does this change affect health data?
 ## Screenshots/Logs
 (If applicable)
 ```
-
-### Review Requirements
-
-- ✅ At least 1 approval required from team members
-- ✅ All checks must pass (linting, tests, builds)
-- ✅ Branch must be up to date with develop
-- ✅ No merge conflicts
 
 
 ### After Approval
